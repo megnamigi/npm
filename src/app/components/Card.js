@@ -22,7 +22,7 @@ const Card = ({ article }) => {
       <div className="absolute bottom-0 p-5 w-full flex flex-col gap-3">
         <div className="flex items-center gap-3 text-white/80 text-xs">
           <span className="flex items-center gap-1"><Eye size={14} /> {article.views}</span>
-          <span className="flex items-center gap-1"><MessageCircle size={14} /> 0</span>
+          <span className="flex items-center gap-1"><MessageCircle size={14} /> 10</span>
         </div>
         
         <h3 className="text-white font-bold text-sm leading-snug line-clamp-3">
